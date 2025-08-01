@@ -1,0 +1,60 @@
+/* Hanya h2 judul menu yang berubah warna saat dark mode */
+.dark h2.menu-title {
+  color: #f3f4f6;
+}
+@import "tailwindcss"; 
+
+/* Custom styles */
+.hero-overlay {
+  background-color: rgb(0 0 0 / 50%);
+}
+
+.menu-item {
+  @apply transition-all duration-300 hover:translate-y-[-5px] hover:shadow-lg;
+}
+
+.testimoni {
+  @apply transition-all duration-300 hover:translate-y-[-5px] hover:shadow-lg;
+}
+
+.nav-link {
+  @apply relative after:content-[''] after:absolute after:w-0 after:h-0.5 
+         after:bottom-0 after:left-0 after:bg-red-800 after:transition-all 
+         after:duration-300 hover:after:w-full;
+}
+
+#dark-icon.hidden,
+#light-icon.hidden {
+    display: none !important;
+}
+
+
+/* Dark mode style */
+.dark .menu-item {
+  @apply bg-gray-800 border-gray-700;
+}
+
+.dark h2, 
+.dark h3,
+.dark p{
+  @apply text-gray-100;
+}
+.dark .menu {
+  @apply bg-gray-700;
+}
+
+
+.dark .about {
+  @apply bg-gray-800;
+}
+
+.dark .komen {
+  @apply bg-gray-950;
+}
+.dark .testimoni {
+  @apply bg-gray-800;
+}
+
+.dark h4 {
+  @apply text-yellow-200;
+}
